@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <title>المنصات الإلكترونية</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f0f4f8;
+            color: #222;
+            margin: 0;
+            padding: 20px;
+        }
+        .box {
+            max-width: 650px;
+            margin: 30px auto;
+            background: #ffffff;
+            padding: 25px;
+            border-radius: 10px;
+            border-top: 5px solid #2b6cb0;
+        }
+        h1 {
+            color: #2b6cb0;
+            text-align: center;
+        }
+        h3 {
+            color: #2c5282;
+            margin-top: 20px;
+        }
+        ul {
+            line-height: 1.8;
+        }
+        button {
+            display: block;
+            margin: 25px auto 0;
+            padding: 10px 20px;
+            background-color: #2b6cb0;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 15px;
+        }
+        button:hover {
+            background-color: #1a365d;
+        }
+        .footer {
+            text-align: center;
+            margin-top: 20px;
+            font-size: 13px;
+            color: #666;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="box">
+        <h1>المنصات التعليمية الإلكترونية</h1>
+        <p>المنصات التعليمية هي مواقع وتطبيقات بتسهل التواصل بين الدكتور والطالب وبتنظم الدراسة أونلاين.</p>
+
+        <h3>أشهر المنصات:</h3>
+        <ul>
+            <li><b>Google Classroom:</b> لرفع المحاضرات وتنظيم الواجبات والدرجات.</li>
+            <li><b>Microsoft Teams:</b> للمحاضرات المباشرة والمناقشات الجماعية.</li>
+            <li><b>Moodle:</b> لإدارة المقررات الدراسية والامتحانات الإلكترونية.</li>
+        </ul>
+
+        <button onclick="welcomeMsg()">اضغط هنا</button>
+
+        <div class="footer">إعداد: حنين مصطفى</div>
+    </div>
+
+    <script>
+        window.onload = function() {
+            alert("أهلاً بك يا دكتورة في صفحتي عن المنصات الإلكترونية");
+        };
+
+        function welcomeMsg() {
+            alert("شكراً لزيارة الصفحة!");
+        }
+    </script>
+
+</body>
+</html>
